@@ -1,0 +1,18 @@
+name: VampireX
+version: 1.0
+api-version: 1.13
+description: Become a Vampire and regenerate your health by killing other players and mobs.
+main: com.xl1te.vampirex.VampireX
+author: xl1te
+commands:
+  vampirex:
+    description: Main command for VampireX
+    usage: /<command> reload
+    permission: vampirex.admin
+permissions:
+  vampirex.use:
+    description: Allows the player to use the vampire ability
+    default: true
+  vampirex.admin:
+    description: Allows reloading the plugin configuration
+    default: op

@@ -1,0 +1,20 @@
+# Vampire Plugin Configuration
+
+# Default amount of health to regenerate if entity not in custom list
+heal-amount: 2.0
+
+# Whether to use custom heal amounts per entity type else plugin will use default heal-amount for all
+custom-heal-amounts: true
+
+# Amount of health to regenerate per entity type (1.0 = 0.5 hearts
+entity-heal-amounts:
+  PLAYER: 4.0
+  ZOMBIE: 2.0
+  COW: 1.0
+  SPIDER: 0.0
+
+# Whether to send the heal message or not
+send-message: true
+
+# Message sent to the player when they heal
+heal-message: "&cYou drank the blood of your victim and felt rejuvenated!"
